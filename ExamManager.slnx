@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="ExamManager.Api/ExamManager.Api.csproj" />
+  <Project Path="ExamManager.Tests/ExamManager.Tests.csproj" />
+</Solution>
